@@ -1,0 +1,13 @@
+body {
+    display: grid;
+    grid-row: 1fr 1fr 8fr;
+    color: black;
+    background-color: rgb(255, 244, 230);
+    height: 100vh;
+    width: 100vw;
+}
+
+.NavBar {
+    display: grid;
+    grid-row: auto 1fr;
+}
