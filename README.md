@@ -1,0 +1,1 @@
+This is an application built for  tracking competitve programming platforms like leetcode, codefroces, codechef etc across multiple batches.
